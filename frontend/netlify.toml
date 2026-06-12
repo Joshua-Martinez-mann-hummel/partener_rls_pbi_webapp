@@ -1,0 +1,10 @@
+# Netlify build configuration for a Vite-based React project
+
+[build]
+  command = "npm run build" # The command to build your site
+  publish = "dist"          # The directory to publish
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
